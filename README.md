@@ -42,3 +42,5 @@ one-liner either lands or dies.
 ## License
 
 MIT — see `LICENSE`.
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
